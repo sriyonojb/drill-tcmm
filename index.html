@@ -1,6 +1,5 @@
-
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d2037"><title>DRILL TCMM | Dashboard V5.2</title><style>:root{font-family:Inter,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:14px;line-height:1.45;color:#e5eef9;background:#071426;color-scheme:dark}
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d2037"><title>DRILL TCMM | V5.2.4</title><style>:root{font-family:Inter,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:14px;line-height:1.45;color:#e5eef9;background:#071426;color-scheme:dark}
 *{box-sizing:border-box}body{margin:0;min-width:320px}button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}
 :focus-visible{outline:2px solid #4ac4e7;outline-offset:2px}a{color:inherit}
 .layout{display:flex;min-height:100vh}.sidebar{width:232px;min-width:232px;background:#0d2037;border-right:1px solid #25415c;padding:21px 13px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;z-index:15}.brand{display:flex;align-items:center;gap:11px;margin:2px 7px 27px}.logo{height:42px;width:42px;border-radius:12px;display:grid;place-items:center;background:#087e9a;font-weight:850;font-size:21px;color:white}.brand strong{display:block;font-size:17px;letter-spacing:.6px}.brand small,.muted{color:#9bb0c9}.nav{display:flex;flex-direction:column;gap:7px}.nav-btn{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:13px 13px;border:1px solid transparent;color:#a9bed5;background:transparent;border-radius:11px;font-weight:650}.nav-btn span:first-child{width:20px;text-align:center;font-size:18px}.nav-btn:hover{background:#19334f}.nav-btn.active{color:#f7fbff;background:#1e6790;border-color:#258ebc}.side-foot{margin-top:auto;padding:18px 10px 4px;font-size:12px;color:#879eb8;line-height:1.65}.main{min-width:0;flex:1;padding:30px clamp(15px,2.6vw,40px) 55px;max-width:1800px}.top{display:flex;gap:12px;justify-content:space-between;align-items:center;margin-bottom:22px}.eyebrow{letter-spacing:1.6px;color:#6fd6ee;text-transform:uppercase;font-size:10px;font-weight:800}.page-title{font-size:clamp(24px,3vw,34px);margin:4px 0}.subtitle{margin:4px 0 0;color:#91a6bd}.toolbar{display:flex;align-items:center;gap:10px}.btn{border:1px solid #395879;background:#17334e;color:#e7f1fb;padding:10px 14px;border-radius:9px;font-weight:650;white-space:nowrap}.btn:hover{background:#24506e}.btn.primary{background:#146f9a;border-color:#288cb3}.btn.ghost{background:transparent}.btn.small{font-size:12px;padding:7px 10px}.btn.active{background:#168cb9;color:white;border-color:#38b0dd}.icon-btn{display:none}.load-status{font-size:12px;color:#8fb3c6}.panel{background:linear-gradient(155deg,#112940,#0c2036);border:1px solid #2b4864;border-radius:16px;box-shadow:0 12px 34px #020a151f;padding:20px;margin-bottom:19px}.panel-head{display:flex;justify-content:space-between;align-items:start;gap:10px;margin-bottom:16px}.panel-head h2,.filter-title{font-size:17px;margin:0;font-weight:750}.panel-head p{font-size:12px;color:#94aabe;margin:3px 0 0}.filters{padding:18px 20px 20px;margin-bottom:22px}.filters .label{display:block;font-size:12px;color:#a7bcd0;font-weight:680;margin-bottom:8px}.period-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:15px;margin-bottom:17px}.period-pills{display:flex;gap:8px;flex-wrap:wrap}.filter-line{display:grid;grid-template-columns:minmax(150px,210px) minmax(150px,210px) auto minmax(150px,200px) minmax(170px,1fr);gap:12px;align-items:end;margin-top:17px}.field input,.field select,.search-field input,.inline-select{width:100%;border:1px solid #3c5774;border-radius:9px;padding:10px 11px;min-height:40px;background:#10243b;color:#f2f7fc;outline:none}.field input:focus,.field select:focus,.search-field input:focus{border-color:#65badb}.field label{display:block;color:#9fb7cf;font-size:12px;margin-bottom:7px}.filter-reset{align-self:end;height:40px}.spaced{margin-top:26px}.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.metric{background:linear-gradient(140deg,#193f5b,#102840);padding:21px;border:1px solid #346180;border-radius:15px;min-height:121px}.metric .num{font-size:35px;font-weight:840;letter-spacing:-1px;line-height:1.4}.metric .desc{font-size:13px;color:#b0c6d8}.two-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:20px}.bar-list{display:flex;flex-direction:column;gap:12px}.bar-item{display:grid;grid-template-columns: minmax(105px,1fr) minmax(70px,2fr) 42px;gap:12px;align-items:center;font-size:13px}.bar-name{overflow-wrap:anywhere;color:#dfebf9}.bar-track{height:9px;background:#1d3c55;border-radius:10px;overflow:hidden}.bar-fill{height:100%;background:linear-gradient(90deg,#1198ae,#67bdea);border-radius:10px}.bar-value{text-align:right;color:#b5c9d9;font-weight:750}.table-scroll{overflow:auto;border:1px solid #29465f;border-radius:10px;max-width:100%}.data-table{border-collapse:separate;border-spacing:0;width:100%;min-width:750px;font-size:12px}.data-table th{position:sticky;top:0;background:#1f3a56;color:#bad2e4;z-index:1;font-size:11px;letter-spacing:.15px;text-align:left;padding:12px 12px;white-space:nowrap;border-bottom:1px solid #3f5a70}.data-table td{padding:12px;vertical-align:top;border-bottom:1px solid #264059;overflow-wrap:anywhere}.data-table tr:last-child td{border-bottom:none}.data-table tbody tr:hover{background:#1836508c}.wrap{white-space:pre-wrap;overflow-wrap:anywhere;min-width:125px;max-width:260px;text-align:left}.left{text-align:left}.nowrap{white-space:nowrap}.table-footer{font-size:12px;color:#91a8bd;margin:12px 2px 0}.subnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.view{display:none}.view.active{display:block}.empty{color:#8ca5bf;font-size:13px;padding:12px 0}.status-dot{display:inline-block;width:8px;height:8px;background:#27be90;border-radius:50%;margin-right:6px}.badge{display:inline-block;padding:3px 8px;border-radius:6px;font-size:11px;font-weight:750;background:#26425c}.badge.saved{background:#164939;color:#7ce0b5}.badge.periksa,.badge.error{background:#563c25;color:#ffbf7b}.badge.duplicate{background:#33365c;color:#b8bcff}.badge.ignored{background:#374354;color:#c0ccd9}.notice{border-left:3px solid #83bcdd;color:#b7cedf;padding:9px 12px;background:#1a3550;border-radius:6px;font-size:12px}.copy-note{font-size:12px;color:#b9dcca;min-height:18px;margin-top:8px}.report-exports{display:flex;gap:10px;flex-wrap:wrap}.report-options{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.footer-status{color:#718aa4;font-size:11px;margin-top:22px}.sticky-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.loading{opacity:.75;pointer-events:none}.table-section{margin:20px 0}.shell-overlay{display:none}.top-left{display:flex;gap:12px;align-items:center}
@@ -52,10 +51,55 @@
 </style><style>
 summary{cursor:pointer;color:#80ddf4}
 @media(max-width:700px){.main .top{display:block;margin-bottom:12px}.main .toolbar{display:flex;justify-content:space-between;margin-top:10px}.toolbar #loadStatus{display:block}.main .page-title{font-size:19px}.main .subtitle,.metric .desc:last-child{display:none}.main .metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}.main .metric-grid .metric{grid-column:auto;padding:10px 7px;min-height:0}.metric .desc{font-size:11px;min-height:32px}.metric .num{font-size:24px}.main .filters{margin-bottom:8px;padding:12px}.filter-title{font-size:14px}}
+</style><style>
+#view-reports .table-scroll {max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+#view-reports table.bus-table {table-layout:auto;width:100%;min-width:2980px}
+#view-reports .bus-table th, #view-reports .bus-table td {
+ text-align:center;vertical-align:middle;white-space:normal;
+ overflow-wrap:break-word;word-break:normal;line-height:1.5;
+ font-variant-numeric:tabular-nums;padding:12px 14px;
+}
+#view-reports .bus-table th {white-space:nowrap}
+#view-reports .bus-table td:nth-child(n+8):nth-child(-n+17) {
+ min-width:175px;max-width:360px;white-space:pre-wrap;
+}
+#view-reports .bus-table td:nth-child(n+8):nth-child(-n+11) {min-width:280px}
+#view-reports .bus-table td:nth-child(5) {min-width:180px}
+#view-reports .bus-table td:nth-child(6),#view-reports .bus-table td:nth-child(7),
+#view-reports .bus-table td:nth-child(18) {white-space:nowrap;max-width:none}
+#reportHead.bus-head th:nth-child(-n+4),
+#reportBody.bus-body td:nth-child(-n+4),#reportBody.bus-body .badge {
+ text-align:center!important;vertical-align:middle!important;
+ white-space:nowrap!important;word-break:normal!important;overflow-wrap:normal!important;
+ max-width:none!important;hyphens:none;
+}
+#reportBody.bus-body .badge {display:inline-block;min-width:48px}
+#reportHead.bus-head th:nth-child(1),#reportBody.bus-body td:nth-child(1){min-width:88px!important}
+#reportHead.bus-head th:nth-child(2),#reportBody.bus-body td:nth-child(2){min-width:128px!important}
+#reportHead.bus-head th:nth-child(3),#reportBody.bus-body td:nth-child(3){min-width:134px!important}
+#reportHead.bus-head th:nth-child(4),#reportBody.bus-body td:nth-child(4){min-width:96px!important}
+</style>
+<style>
+#view-reports table .bus-copy {vertical-align:middle;text-align:center;min-width:98px;position:sticky;right:0;background:#112940;box-shadow:-3px 0 6px #05152344;z-index:2;padding:8px}
+#view-reports table th.bus-copy {background:#1f3a56;z-index:3}
+.bus-copy button {min-width:78px;min-height:42px;padding:8px}
+.bus-copy button:disabled {background:#13644e;opacity:1}
+#view-reports .bus-table .badge {white-space:nowrap}
+</style><style>
+.point-hit{cursor:pointer;touch-action:manipulation;pointer-events:all}
+.point-hit[aria-pressed=true],.point-hit:focus-visible{stroke:#fff;stroke-width:2;fill:#ffffff15}
+.point-detail{color:#afc9dd;margin-top:10px;font-size:13px;scroll-margin-top:12px}
+.point-detail:empty{display:none}
+.point-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#eef8ff}
+.point-detail .activity{color:#45c7ef}.point-detail .breakdown{color:#ffba74}
+.point-card{background:#0b2035;padding:14px;border:1px solid #2b4b65;border-radius:12px;margin:10px 0}
+.point-card dl{display:grid;grid-template-columns:minmax(88px,22%) 1fr;gap:9px 12px;margin-bottom:0}
+.point-card dd{margin:0;white-space:pre-wrap;color:#eaf4ff}
+.point-card *{min-width:0;overflow-wrap:anywhere}
 </style></head><body><div class="layout">
   <div class="shell-overlay" id="overlay"></div>
   <aside class="sidebar" id="sidebar">
-    <div class="brand"><div class="logo">D</div><div><strong>DRILL TCMM</strong><small>Operations Dashboard</small></div></div>
+    <div class="brand"><div class="logo">D</div><div><strong>DRILL TCMM</strong><small>Operations Dashboard · V5.2.4</small></div></div>
     <nav class="nav" aria-label="Menu utama">
       <button type="button" class="nav-btn active" data-view="overview"><span>▦</span>Overview</button>
       <button type="button" class="nav-btn" data-view="analysis"><span>▥</span>Analysis</button>
@@ -90,7 +134,7 @@ summary{cursor:pointer;color:#80ddf4}
       <section class="panel trend-panel" aria-label="Maintenance Activity Trend">
         <div class="panel-head"><div><span class="eyebrow">MAINTENANCE MONITORING</span><h2>Maintenance Activity Trend</h2><p>Tren laporan maintenance berdasarkan periode dan unit yang dipilih</p></div></div>
         <div class="trend-legend"><span><i class="trend-dot daily"></i>Daily Activity</span><span><i class="trend-dot bus"></i>Breakdown BUS</span></div>
-        <div class="trend-graphic" id="maintenanceTrendChart" aria-live="polite"></div>
+        <div class="trend-graphic" id="maintenanceTrendChart" aria-live="polite"></div><section class="point-detail" id="maintenanceTrendChartDetail" aria-label="Detail titik grafik"></section>
         <p class="trend-note" id="maintenanceTrendNote">Menghitung laporan dari Google Sheet…</p>
       </section>
 
@@ -103,9 +147,9 @@ summary{cursor:pointer;color:#80ddf4}
       <section class="panel table-section"><div class="panel-head"><div><span class="eyebrow">RECENT REPORT</span><h2>Lifetime Part</h2></div></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Tanggal</th><th>Unit</th><th>HM</th><th>Pengirim</th><th>Nama Komponen</th><th>Status Komponen</th><th>Riwayat ke-</th></tr></thead><tbody id="recentLife"></tbody></table></div></section>
     </div>
 
-    <div class="view" id="view-analysis"><section class="panel trend-panel" aria-label="Maintenance Activity Trend"><div class="panel-head"><div><h2>Maintenance Activity Trend</h2><p>Periode mengikuti filter dashboard</p></div></div><div class="trend-legend"><span><i class="trend-dot daily"></i>Daily Activity</span><span><i class="trend-dot bus"></i>Breakdown BUS</span></div><div class="trend-graphic" id="maintenanceTrendAnalysis"></div></section><div class="two-cols"><section class="panel"><div class="panel-head"><h2>Mayor Komponen Sering Rusak</h2></div><div class="bar-list" id="majorAnalysis"></div></section><section class="panel"><div class="panel-head"><h2>Ranking Penggantian Part</h2><button class="btn small" id="showAllAnalysis">Lihat semua</button></div><div class="bar-list" id="replacementAnalysis"></div></section></div><section class="panel"><div class="panel-head"><h2>Breakdown per Unit</h2></div><div class="bar-list" id="unitBreakdownChart"></div></section></div>
+    <div class="view" id="view-analysis"><section class="panel trend-panel" aria-label="Maintenance Activity Trend"><div class="panel-head"><div><h2>Maintenance Activity Trend</h2><p>Periode mengikuti filter dashboard</p></div></div><div class="trend-legend"><span><i class="trend-dot daily"></i>Daily Activity</span><span><i class="trend-dot bus"></i>Breakdown BUS</span></div><div class="trend-graphic" id="maintenanceTrendAnalysis"></div><section class="point-detail" id="maintenanceTrendAnalysisDetail" aria-label="Detail titik grafik"></section></section><div class="two-cols"><section class="panel"><div class="panel-head"><h2>Mayor Komponen Sering Rusak</h2></div><div class="bar-list" id="majorAnalysis"></div></section><section class="panel"><div class="panel-head"><h2>Ranking Penggantian Part</h2><button class="btn small" id="showAllAnalysis">Lihat semua</button></div><div class="bar-list" id="replacementAnalysis"></div></section></div><section class="panel"><div class="panel-head"><h2>Breakdown per Unit</h2></div><div class="bar-list" id="unitBreakdownChart"></div></section></div>
     <div class="view" id="view-unit"><section class="panel"><div class="panel-head"><h2>Aktivitas dan breakdown per unit</h2><p>Ikuti filter unit dan periode di bagian atas.</p></div><div class="bar-list" id="unitActivityChart"></div></section></div>
-    <div class="view" id="view-reports"><section class="panel"><div class="panel-head"><div><span class="eyebrow">REPORTS</span><h2>Daftar Laporan</h2><p>Excel berisi semua hasil filter yang sedang aktif.</p></div><div class="report-options"><select class="inline-select" id="reportType"><option value="activity">Daily Activity</option><option value="breakdown">Breakdown Report</option><option value="lifetime">Lifetime Part</option></select><button type="button" class="btn" id="reportCopy">Salin</button><button type="button" class="btn" id="reportExcel">↓ Download Excel (.xlsx)</button></div></div><div class="table-scroll"><table class="data-table"><thead id="reportHead"></thead><tbody id="reportBody"></tbody></table></div><p class="table-footer" id="reportCount"></p><p class="copy-note" id="reportFeedback" aria-live="polite"></p></section></div>
+    <div class="view" id="view-reports"><section class="panel"><div class="panel-head"><div><span class="eyebrow">REPORTS</span><h2>Daftar Laporan</h2><p>Excel berisi semua hasil filter yang sedang aktif.</p></div><div class="report-options"><select class="inline-select" id="reportType"><option value="activity">Daily Activity</option><option value="breakdown">Breakdown Report</option><option value="lifetime">Lifetime Part</option></select><button type="button" class="btn" id="reportExcel">↓ Download Excel (.xlsx)</button></div></div><div class="table-scroll"><table class="data-table"><thead id="reportHead"></thead><tbody id="reportBody"></tbody></table></div><p class="table-footer" id="reportCount"></p><p class="copy-note" id="reportFeedback" aria-live="polite"></p></section></div>
 
     <div class="view" id="view-wa"><section class="panel"><div class="panel-head"><div><span class="eyebrow">WHATSAPP SYSTEM LOG</span><h2>WA Log</h2><p>Hanya grup aktif pada WA_GROUPS. WA Log ditampilkan untuk pemantauan, tanpa tombol salin atau ekspor Excel.</p></div></div><div class="subnav"><select class="inline-select" id="waStatus"><option value="">Semua status</option><option>saved</option><option>periksa</option><option>ignored</option><option>duplicate</option><option>error</option><option>reply_sent</option><option>reply_queued</option></select><select class="inline-select" id="waGroup"><option value="">Semua grup aktif</option></select><input class="inline-select" type="search" id="waSearch" placeholder="Cari WA Log…" /></div><div class="sticky-actions"><span class="muted" id="waCount">0 baris</span></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Waktu</th><th>Status</th><th>Nama Grup</th><th>Pengirim</th><th>Hasil</th><th>Alasan</th><th>Isi Ringkas</th><th>Slot Penerima</th></tr></thead><tbody id="waBody"></tbody></table></div><p class="table-footer" id="waFoot"></p></section></div>
     <div class="footer-status" id="footerStatus">Mode tampilan baca-saja. Data tidak diubah.</div>
@@ -235,12 +279,67 @@ function trendLabel(key,mode) {
  if(mode==='month')return key.slice(5,7)+'/'+key.slice(0,4);
  return key.slice(8,10)+'/'+key.slice(5,7);
 }
+function pointRows(type,key,mode){
+ return $.filtered[type].filter(r=>{
+  const k=dateKey(r.date);
+  return k && (type==='activity'||norm(r.status)==='BUS') && trendBucket(k,mode)===key;
+ });
+}
+function pointPeriod(key,mode){
+ if(mode==='month')return trendLabel(key,mode);
+ if(mode==='day')return formatDate(key);
+ const end=trendLocalDate(key);end.setDate(end.getDate()+6);
+ return formatDate(key)+' – '+formatDate(trendDateKey(end));
+}
+function enablePoints(root,svg,series,element,x,y){
+ const panel=byId(root.id+'Detail'),hint='Ketuk titik pada grafik untuk melihat daftar laporan.';
+ panel.textContent=hint;
+ const node=(p,t,label,cls='')=>{const el=document.createElement(t);el.className=cls;el.textContent=label;p.appendChild(el);return el};
+ let current;
+ function open(hit,i,types){
+  if(current)current.setAttribute('aria-pressed','false');
+  current=hit;hit.setAttribute('aria-pressed','true');panel.replaceChildren();
+  const key=series.keys[i],bar=node(panel,'div','','point-bar');
+  node(bar,'strong',pointPeriod(key,series.mode));
+  const close=node(bar,'button','Tutup','btn small');
+  close.onclick=()=>{panel.textContent=hint;hit.setAttribute('aria-pressed','false');hit.focus()};
+  for(const type of types){
+   const rows=pointRows(type,key,series.mode);
+   const label=type==='activity'?'Daily Activity':'Breakdown BUS';
+   node(panel,'h3',label+' · '+rows.length+' laporan',type);
+   if(!rows.length)node(panel,'p','Tidak ada laporan pada periode ini.');
+   rows.forEach((r,j)=>{
+    const card=node(panel,'article','','point-card'),top=node(card,'div','','point-bar');
+    node(top,'strong',(j+1)+'. '+r.unit+' · '+formatDate(r.date));
+    const copy=node(top,'button','Salin','btn small primary');copy.onclick=()=>copyReport(r,copy,type);
+    const dl=node(card,'dl','');
+    reportRow(r,type).forEach((field,k)=>{
+     node(dl,'dt',REPORT_HEADERS[type][k]);node(dl,'dd',s(field.value)||'—');
+    });
+   });
+  }
+  if(panel.getBoundingClientRect().top>window.innerHeight-150)panel.scrollIntoView({block:'start'});
+ }
+ series.keys.forEach((key,i)=>{
+  const same=series.activity[i]===series.breakdown[i];
+  for(const type of same?['activity']:['activity','breakdown']){
+   const types=same?['activity','breakdown']:[type];
+   const label=types.map(t=>(t==='activity'?'Daily Activity':'Breakdown BUS')+' '+series[t][i]).join(', ')+' · '+pointPeriod(key,series.mode);
+   const hit=element('circle',{cx:x(i),cy:y(series[type][i]),r:13,fill:'transparent',class:'point-hit',tabindex:0,role:'button','aria-pressed':'false','aria-label':label,'aria-controls':panel.id});
+   const title=document.createElementNS(svg.namespaceURI,'title');title.textContent=label;hit.appendChild(title);
+   hit.addEventListener('click',()=>open(hit,i,types));
+   hit.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open(hit,i,types)}});
+  }
+ });
+}
+
 function drawMaintenanceTrend(id,series) {
+ byId(id+'Detail').replaceChildren();
  const root=byId(id);if(!root)return;root.replaceChildren();
  if(!series||!series.keys.length){const p=document.createElement('p');p.className='empty';p.textContent='Tidak ada laporan maintenance pada filter ini';root.appendChild(p);return;}
- const NS='http://www.w3.org/2000/svg',W=880,H=285,left=50,right=18,top=22,bottom=45;
+ const NS='http://www.w3.org/2000/svg',W=Math.max(880,72+32*series.keys.length),H=285,left=50,right=18,top=22,bottom=45;
  const width=W-left-right,height=H-top-bottom,peak=Math.max(1,...series.activity,...series.breakdown),stepValue=Math.max(1,Math.ceil(peak/4)),axisMax=stepValue*4;
- const svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('role','img');
+ const svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('role','group');svg.style.minWidth=W+'px';
  svg.setAttribute('aria-label',`Maintenance Activity Trend, ${series.dailyTotal} Daily Activity dan ${series.busTotal} Breakdown BUS`);
  const element=(tag,attrs,text)=>{const el=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));if(text!==undefined)el.textContent=text;svg.appendChild(el);return el;};
  const x=i=>left+(series.keys.length===1?width/2:(i/(series.keys.length-1))*width);
@@ -256,13 +355,16 @@ function drawMaintenanceTrend(id,series) {
   const points=values.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
   element('polyline',{points,fill:'none',stroke:color,'stroke-width':2.8,'stroke-linecap':'round','stroke-linejoin':'round'});
   values.forEach((v,i)=>{
-   if(n>60&&i%Math.ceil(n/60)!==0&&i!==n-1)return;
+   if(name==='Breakdown BUS'&&series.activity[i]===v){
+    element('circle',{cx:x(i),cy:y(v),r:6,fill:'#45c7ef'});
+   }
    const circle=element('circle',{cx:x(i),cy:y(v),r:3.7,fill:color,stroke:'#102840','stroke-width':1.4});
    const title=document.createElementNS(NS,'title');title.textContent=`${name}: ${v} laporan — ${trendLabel(series.keys[i],series.mode)}`;circle.appendChild(title);
   });
  };
  plot(series.activity,'#45c7ef','Daily Activity');plot(series.breakdown,'#ffba74','Breakdown BUS');
  root.appendChild(svg);
+ enablePoints(root,svg,series,element,x,y);
 }
 function renderMaintenanceTrend(){
  const series=maintenanceSeries();
@@ -300,6 +402,27 @@ function showReport(){const type=byId('reportType').value,head=byId('reportHead'
  REPORT_HEADERS[type].forEach(h=>{const th=document.createElement('th');th.textContent=h;tr.append(th)});head.append(tr);
  const arr=sortDate($.filtered[type],type),limit=250;
  addRows('reportBody',arr,r=>reportRow(r,type),limit);
+ const bus=type==='breakdown';
+ const table=head.closest('table');
+ table.classList.toggle('bus-table',bus);
+ head.classList.toggle('bus-head',bus);
+ byId('reportBody').classList.toggle('bus-body',bus);
+ {
+   const th=document.createElement('th');
+   th.textContent='Aksi';th.className='bus-copy';th.scope='col';tr.append(th);
+   const body=byId('reportBody');
+   if(!arr.length && body.rows.length)body.rows[0].cells[0].colSpan=tr.cells.length;
+   arr.slice(0,limit).forEach((row,i)=>{
+     const cell=body.rows[i].insertCell();
+     cell.className='bus-copy';
+     const button=document.createElement('button');
+     button.className='btn primary small';button.type='button';button.textContent='Salin';
+     button.setAttribute('aria-label','Salin '+row.unit+' '+formatDate(row.date)+' baris '+(i+1));
+     button.addEventListener('click',()=>copyReport(row,button,type));
+     cell.append(button);
+   });
+ }
+
  txt('reportCount',`Menampilkan ${nfmt(Math.min(arr.length,limit))} dari ${nfmt(arr.length)} baris. File Excel mencakup semua hasil filter.`);
 }
 function activeWaGroups(){const select=byId('waGroup'),prev=select.value;select.replaceChildren();appendOption(select,'','Semua grup aktif');($.data.allowedGroups||[]).forEach(x=>appendOption(select,x,x));if([...select.options].some(x=>x.value===prev))select.value=prev;}
@@ -314,15 +437,17 @@ function setView(view){$.active=view;document.querySelectorAll('.view').forEach(
  txt('pageTitle',NAV[view][0]);txt('pageDesc',NAV[view][1]);byId('sidebar').classList.remove('open');byId('overlay').classList.remove('show');}
 function switchRank(){ $.showAllReplace=!$.showAllReplace;renderOverview(); }
 function reportArray(type){return sortDate($.filtered[type],type).map(r=>reportRow(r,type).map(c=>s(c.value)));}
-async function copyReport(){
- const type=byId('reportType').value;
- if(!REPORT_HEADERS[type]) return;
- const data=[REPORT_HEADERS[type],...reportArray(type)];
+async function copyReport(one,button,type){
+ const data=[REPORT_HEADERS[type],reportRow(one,type).map(c=>s(c.value))];
  const tsv=data.map(row=>row.map(cell=>String(cell).replace(/\t/g,' ').replace(/\r?\n/g,' | ')).join('\t')).join('\n');
  let success=false;
  try { if(navigator.clipboard && window.isSecureContext){await navigator.clipboard.writeText(tsv);success=true;} }catch(e){}
  if(!success){const field=document.createElement('textarea');field.value=tsv;field.style.cssText='position:fixed;top:0;left:0;width:2px;height:2px;opacity:0';document.body.append(field);field.focus();field.select();try{success=document.execCommand('copy')}catch(e){}field.remove();}
- if(success){txt('reportFeedback',`${nfmt($.filtered[type].length)} baris ${byId('reportType').selectedOptions[0].textContent} disalin.`);}
+ if(success && button){
+   button.textContent='Tersalin';button.disabled=true;
+   txt('reportFeedback','1 baris '+one.unit+' • '+formatDate(one.date)+' disalin.');
+   setTimeout(()=>{button.textContent='Salin';button.disabled=false},1500);
+ }
  else {txt('reportFeedback','Clipboard dibatasi browser. Gunakan kotak salin manual.');byId('copyText').value=tsv;byId('copyPanel').hidden=false;byId('copyText').focus();byId('copyText').select();}
 }
 /* Minimal valid XLSX generator using ZIP STORE (no external CDN/library). */
@@ -382,7 +507,6 @@ function bind(){
  byId('reportType').addEventListener('change',showReport);
  ['waStatus','waGroup'].forEach(id=>byId(id).addEventListener('change',updateWa));byId('waSearch').addEventListener('input',updateWa);
  byId('copyClose').addEventListener('click',()=>{byId('copyPanel').hidden=true;});
- byId('reportCopy').addEventListener('click',copyReport);
  byId('reportExcel').addEventListener('click',exportReport);
  const waView=byId('view-wa');
  ['copy','cut','dragstart','contextmenu'].forEach(eventName=>waView.addEventListener(eventName,event=>event.preventDefault()));
