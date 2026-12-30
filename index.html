@@ -1,70 +1,395 @@
 
-<!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8">
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#0d2037"><title>DRILL TCMM | Dashboard V5.2</title><style>:root{font-family:Inter,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;font-size:14px;line-height:1.45;color:#e5eef9;background:#071426;color-scheme:dark}
+*{box-sizing:border-box}body{margin:0;min-width:320px}button,input,select{font:inherit}button{cursor:pointer}button:disabled{opacity:.55;cursor:not-allowed}
+:focus-visible{outline:2px solid #4ac4e7;outline-offset:2px}a{color:inherit}
+.layout{display:flex;min-height:100vh}.sidebar{width:232px;min-width:232px;background:#0d2037;border-right:1px solid #25415c;padding:21px 13px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;z-index:15}.brand{display:flex;align-items:center;gap:11px;margin:2px 7px 27px}.logo{height:42px;width:42px;border-radius:12px;display:grid;place-items:center;background:#087e9a;font-weight:850;font-size:21px;color:white}.brand strong{display:block;font-size:17px;letter-spacing:.6px}.brand small,.muted{color:#9bb0c9}.nav{display:flex;flex-direction:column;gap:7px}.nav-btn{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:13px 13px;border:1px solid transparent;color:#a9bed5;background:transparent;border-radius:11px;font-weight:650}.nav-btn span:first-child{width:20px;text-align:center;font-size:18px}.nav-btn:hover{background:#19334f}.nav-btn.active{color:#f7fbff;background:#1e6790;border-color:#258ebc}.side-foot{margin-top:auto;padding:18px 10px 4px;font-size:12px;color:#879eb8;line-height:1.65}.main{min-width:0;flex:1;padding:30px clamp(15px,2.6vw,40px) 55px;max-width:1800px}.top{display:flex;gap:12px;justify-content:space-between;align-items:center;margin-bottom:22px}.eyebrow{letter-spacing:1.6px;color:#6fd6ee;text-transform:uppercase;font-size:10px;font-weight:800}.page-title{font-size:clamp(24px,3vw,34px);margin:4px 0}.subtitle{margin:4px 0 0;color:#91a6bd}.toolbar{display:flex;align-items:center;gap:10px}.btn{border:1px solid #395879;background:#17334e;color:#e7f1fb;padding:10px 14px;border-radius:9px;font-weight:650;white-space:nowrap}.btn:hover{background:#24506e}.btn.primary{background:#146f9a;border-color:#288cb3}.btn.ghost{background:transparent}.btn.small{font-size:12px;padding:7px 10px}.btn.active{background:#168cb9;color:white;border-color:#38b0dd}.icon-btn{display:none}.load-status{font-size:12px;color:#8fb3c6}.panel{background:linear-gradient(155deg,#112940,#0c2036);border:1px solid #2b4864;border-radius:16px;box-shadow:0 12px 34px #020a151f;padding:20px;margin-bottom:19px}.panel-head{display:flex;justify-content:space-between;align-items:start;gap:10px;margin-bottom:16px}.panel-head h2,.filter-title{font-size:17px;margin:0;font-weight:750}.panel-head p{font-size:12px;color:#94aabe;margin:3px 0 0}.filters{padding:18px 20px 20px;margin-bottom:22px}.filters .label{display:block;font-size:12px;color:#a7bcd0;font-weight:680;margin-bottom:8px}.period-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:15px;margin-bottom:17px}.period-pills{display:flex;gap:8px;flex-wrap:wrap}.filter-line{display:grid;grid-template-columns:minmax(150px,210px) minmax(150px,210px) auto minmax(150px,200px) minmax(170px,1fr);gap:12px;align-items:end;margin-top:17px}.field input,.field select,.search-field input,.inline-select{width:100%;border:1px solid #3c5774;border-radius:9px;padding:10px 11px;min-height:40px;background:#10243b;color:#f2f7fc;outline:none}.field input:focus,.field select:focus,.search-field input:focus{border-color:#65badb}.field label{display:block;color:#9fb7cf;font-size:12px;margin-bottom:7px}.filter-reset{align-self:end;height:40px}.spaced{margin-top:26px}.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}.metric{background:linear-gradient(140deg,#193f5b,#102840);padding:21px;border:1px solid #346180;border-radius:15px;min-height:121px}.metric .num{font-size:35px;font-weight:840;letter-spacing:-1px;line-height:1.4}.metric .desc{font-size:13px;color:#b0c6d8}.two-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px;margin-top:20px}.bar-list{display:flex;flex-direction:column;gap:12px}.bar-item{display:grid;grid-template-columns: minmax(105px,1fr) minmax(70px,2fr) 42px;gap:12px;align-items:center;font-size:13px}.bar-name{overflow-wrap:anywhere;color:#dfebf9}.bar-track{height:9px;background:#1d3c55;border-radius:10px;overflow:hidden}.bar-fill{height:100%;background:linear-gradient(90deg,#1198ae,#67bdea);border-radius:10px}.bar-value{text-align:right;color:#b5c9d9;font-weight:750}.table-scroll{overflow:auto;border:1px solid #29465f;border-radius:10px;max-width:100%}.data-table{border-collapse:separate;border-spacing:0;width:100%;min-width:750px;font-size:12px}.data-table th{position:sticky;top:0;background:#1f3a56;color:#bad2e4;z-index:1;font-size:11px;letter-spacing:.15px;text-align:left;padding:12px 12px;white-space:nowrap;border-bottom:1px solid #3f5a70}.data-table td{padding:12px;vertical-align:top;border-bottom:1px solid #264059;overflow-wrap:anywhere}.data-table tr:last-child td{border-bottom:none}.data-table tbody tr:hover{background:#1836508c}.wrap{white-space:pre-wrap;overflow-wrap:anywhere;min-width:125px;max-width:260px;text-align:left}.left{text-align:left}.nowrap{white-space:nowrap}.table-footer{font-size:12px;color:#91a8bd;margin:12px 2px 0}.subnav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.view{display:none}.view.active{display:block}.empty{color:#8ca5bf;font-size:13px;padding:12px 0}.status-dot{display:inline-block;width:8px;height:8px;background:#27be90;border-radius:50%;margin-right:6px}.badge{display:inline-block;padding:3px 8px;border-radius:6px;font-size:11px;font-weight:750;background:#26425c}.badge.saved{background:#164939;color:#7ce0b5}.badge.periksa,.badge.error{background:#563c25;color:#ffbf7b}.badge.duplicate{background:#33365c;color:#b8bcff}.badge.ignored{background:#374354;color:#c0ccd9}.notice{border-left:3px solid #83bcdd;color:#b7cedf;padding:9px 12px;background:#1a3550;border-radius:6px;font-size:12px}.copy-note{font-size:12px;color:#b9dcca;min-height:18px;margin-top:8px}.report-exports{display:flex;gap:10px;flex-wrap:wrap}.report-options{display:flex;align-items:center;gap:10px;flex-wrap:wrap}.footer-status{color:#718aa4;font-size:11px;margin-top:22px}.sticky-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.loading{opacity:.75;pointer-events:none}.table-section{margin:20px 0}.shell-overlay{display:none}.top-left{display:flex;gap:12px;align-items:center}
+@media(max-width:1270px){.filter-line{grid-template-columns:1fr 1fr auto;}.filter-line .field-unit{grid-column:1/2}.filter-line .field-search{grid-column:2/4}.two-cols{grid-template-columns:1fr}}
+@media(max-width:850px){.sidebar{position:fixed;transform:translateX(-101%);transition:transform .2s ease;box-shadow:6px 0 20px #0008}.sidebar.open{transform:translateX(0)}.shell-overlay.show{display:block;position:fixed;inset:0;background:#031222b0;z-index:14}.icon-btn{display:grid;place-items:center;min-height:40px;min-width:40px;border:1px solid #355471;border-radius:10px;background:#15334e;color:white}.main{width:100%;padding:18px 13px 40px}.metric{padding:16px}.filter-line{grid-template-columns:1fr 1fr}.filter-reset{grid-column:1/3;justify-self:start}.filter-line .field-search{grid-column:1/3}.filter-line .field-unit{grid-column:1/3}}
+@media(max-width:580px){.metric-grid{grid-template-columns:1fr 1fr}.metric:nth-child(3){grid-column:1/3}.top{align-items:flex-start}.toolbar .load-status{display:none}.filter-line{grid-template-columns:1fr 1fr}.filters{padding:15px}.panel{padding:14px}.period-row{display:block}.period-pills{margin-top:8px}.table-scroll{margin:0 -3px}.metric .num{font-size:30px}.page-title{font-size:24px}}
+.subnav .inline-select{width:auto;min-width:155px;flex:1 1 180px}.subnav input.inline-select{flex:2 1 240px}.report-options .inline-select{width:auto;min-width:180px}.copy-panel[hidden]{display:none}.copy-panel{position:fixed;inset:0;background:#010b18c9;z-index:50;display:grid;place-items:center;padding:18px}.copy-card{width:min(680px,100%);background:#102b43;border:1px solid #3d6686;border-radius:16px;padding:21px}.copy-card textarea{width:100%;height:280px;background:#071627;color:#eff6ff;border:1px solid #45627f;border-radius:10px;padding:12px;margin:12px 0;resize:vertical}.copy-card .actions{display:flex;justify-content:flex-end}
 
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1">
+/* Dashboard V5.2: filter rows and side navigation */
+.period-row{margin-top:16px;margin-bottom:0;padding-bottom:17px;border-bottom:1px solid #2b4864}
+.date-row{display:grid;grid-template-columns:minmax(165px,230px) minmax(165px,230px) auto;gap:14px;align-items:end;margin-top:21px}
+.filter-extra{display:grid;grid-template-columns:minmax(180px,260px) minmax(250px,1fr);gap:14px;margin-top:21px}
+.filter-reset{justify-self:start;align-self:end;margin-left:5px}
+.filters{margin-bottom:30px;padding-bottom:24px}
+.metric-grid.spaced{margin-top:32px;margin-bottom:24px}
+#view-wa .data-table{-webkit-user-select:none;user-select:none}
+#view-wa .data-table td,#view-wa .data-table th{-webkit-user-select:none;user-select:none}
+#view-wa .sticky-actions{margin-bottom:12px}
+@media (min-width:651px) and (max-width:1000px){
+ .sidebar{width:194px;min-width:194px}
+ .main{padding:22px 18px 45px}
+}
+@media (min-width:651px) and (max-width:850px){
+ .sidebar{position:sticky;transform:none;box-shadow:none;transition:none}
+ .sidebar.open{transform:none}
+ .icon-btn{display:none}
+ .shell-overlay.show{display:none}
+}
+@media (max-width:900px){.date-row{grid-template-columns:minmax(140px,1fr) minmax(140px,1fr) auto}}
+@media (max-width:650px){
+ .date-row{grid-template-columns:minmax(120px,1fr) minmax(120px,1fr)}
+ .filter-reset{grid-column:1/3;margin-left:0}
+ .filter-extra{grid-template-columns:1fr;gap:13px}
+ .period-row{padding-bottom:16px}
+ .metric-grid.spaced{margin-top:26px}
+}
+@media (min-width:651px) and (max-width:900px){.date-row .filter-reset{grid-column:auto;justify-self:start;margin-left:0}}
 
-  <meta name="theme-color" content="#0b1523">
+/* Maintenance Activity Trend V5.2 */
+.trend-panel{margin-top:2px}
+.trend-legend{display:flex;gap:16px;flex-wrap:wrap;color:#b7cce0;font-size:12px;margin:7px 0 11px}
+.trend-legend span{display:inline-flex;gap:7px;align-items:center}
+.trend-dot{display:inline-block;height:10px;width:10px;border-radius:50%}
+.trend-dot.daily{background:#45c7ef}.trend-dot.bus{background:#ffba74}
+.trend-graphic{overflow-x:auto;max-width:100%;border-radius:9px}
+.trend-graphic svg{width:100%;min-width:540px;height:auto;display:block}
+.trend-graphic text{fill:#9fb8d3;font-size:11px;font-family:inherit}
+.trend-note{font-size:12px;color:#9cb0c8;margin:10px 0 0}
+</style><style>
+summary{cursor:pointer;color:#80ddf4}
+@media(max-width:700px){.main .top{display:block;margin-bottom:12px}.main .toolbar{display:flex;justify-content:space-between;margin-top:10px}.toolbar #loadStatus{display:block}.main .page-title{font-size:19px}.main .subtitle,.metric .desc:last-child{display:none}.main .metric-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:12px 0}.main .metric-grid .metric{grid-column:auto;padding:10px 7px;min-height:0}.metric .desc{font-size:11px;min-height:32px}.metric .num{font-size:24px}.main .filters{margin-bottom:8px;padding:12px}.filter-title{font-size:14px}}
+</style></head><body><div class="layout">
+  <div class="shell-overlay" id="overlay"></div>
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="logo">D</div><div><strong>DRILL TCMM</strong><small>Operations Dashboard</small></div></div>
+    <nav class="nav" aria-label="Menu utama">
+      <button type="button" class="nav-btn active" data-view="overview"><span>▦</span>Overview</button>
+      <button type="button" class="nav-btn" data-view="analysis"><span>▥</span>Analysis</button>
+      <button type="button" class="nav-btn" data-view="unit"><span>◫</span>Unit</button>
+      <button type="button" class="nav-btn" data-view="reports"><span>▤</span>Reports</button>
+      <button type="button" class="nav-btn" data-view="wa"><span>◉</span>WA Log</button>
+    </nav>
+    <div class="side-foot">DRILLING TCMM<br>Data Google Sheets — hanya-baca<br><span id="syncTime">Belum diperbarui</span></div>
+  </aside>
+  <main class="main">
+    <div class="top"><div class="top-left"><button type="button" class="icon-btn" id="menuToggle" aria-label="Buka menu">☰</button><div><span class="eyebrow">DRILLING OPERATIONS</span><h1 class="page-title" id="pageTitle">Operations Overview</h1><p class="subtitle" id="pageDesc">Monitoring kegiatan, komponen, dan breakdown unit.</p></div></div><div class="toolbar"><span class="load-status" id="loadStatus">Menghubungkan data…</span><button class="btn primary" id="refreshBtn" type="button">↻ Refresh</button></div></div>
+    <details class="panel filters" aria-label="Filter periode">
+      <summary class="filter-title">Filter data · Periode dan unit</summary>
+      <div class="period-row"><span class="label" style="margin:0">Pilih periode</span><div class="period-pills"><button type="button" class="btn small" data-period="7">7 hari</button><button type="button" class="btn small" data-period="30">30 hari</button><button type="button" class="btn small" data-period="90">90 hari</button><button type="button" class="btn small active" data-period="all">Semua</button></div></div>
+      <div class="date-row" aria-label="Rentang tanggal">
+        <div class="field"><label for="dateFrom">Tanggal awal</label><input type="date" id="dateFrom" /></div>
+        <div class="field"><label for="dateTo">Tanggal akhir</label><input type="date" id="dateTo" /></div>
+        <button type="button" id="resetFilters" class="btn filter-reset">Reset filter</button>
+      </div>
+      <div class="filter-extra">
+        <div class="field field-unit"><label for="unitFilter">Unit</label><select id="unitFilter"><option value="">Semua unit</option></select></div>
+        <div class="field field-search"><label for="searchFilter">Cari laporan</label><input type="search" id="searchFilter" placeholder="Kode DR, nama komponen, action…"/></div>
+      </div>
+    </details>
+    <div class="metric-grid spaced" aria-label="Ringkasan laporan">
+      <div class="metric"><div class="desc">Daily Activity</div><div class="num" id="metricDaily">—</div><div class="desc">Laporan kegiatan</div></div>
+      <div class="metric"><div class="desc">Breakdown Report</div><div class="num" id="metricBreakdown">—</div><div class="desc">Breakdown BUS</div></div>
+      <div class="metric"><div class="desc">Lifetime Part</div><div class="num" id="metricLife">—</div><div class="desc">Riwayat penggantian komponen</div></div>
+    </div>
 
-  <title>DRILLING TCMM Dashboard</title>
+    <div id="view-overview" class="view active">
+      <section class="panel trend-panel" aria-label="Maintenance Activity Trend">
+        <div class="panel-head"><div><span class="eyebrow">MAINTENANCE MONITORING</span><h2>Maintenance Activity Trend</h2><p>Tren laporan maintenance berdasarkan periode dan unit yang dipilih</p></div></div>
+        <div class="trend-legend"><span><i class="trend-dot daily"></i>Daily Activity</span><span><i class="trend-dot bus"></i>Breakdown BUS</span></div>
+        <div class="trend-graphic" id="maintenanceTrendChart" aria-live="polite"></div>
+        <p class="trend-note" id="maintenanceTrendNote">Menghitung laporan dari Google Sheet…</p>
+      </section>
 
-  <style>
-    body {
-      margin: 0;
-      min-height: 100vh;
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      background: #0b1523;
-      color: white;
-      font-family: system-ui, sans-serif;
-      text-align: center;
-    }
+      <div class="two-cols">
+        <section class="panel"><div class="panel-head"><div><span class="eyebrow">FREKUENSI KERUSAKAN</span><h2>Mayor Komponen Paling Sering Rusak</h2><p>Berdasarkan kolom MAYOR KOMPONEN pada Breakdown BUS</p></div></div><div class="bar-list" id="majorChart"></div></section>
+        <section class="panel"><div class="panel-head"><div><span class="eyebrow">REPLACEMENT RANKING</span><h2>Ranking Penggantian Komponen</h2><p>Jumlah kejadian Lifetime Part (termasuk riwayat ke kanan)</p></div><button class="btn small" id="showAllReplacements">Lihat semua</button></div><div class="bar-list" id="replacementChart"></div></section>
+      </div>
+      <section class="panel table-section"><div class="panel-head"><div><span class="eyebrow">RECENT REPORT</span><h2>Daily Activity</h2></div></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Tanggal</th><th>Kode DR</th><th>HM</th><th>Nama Pengirim</th><th>Nama Grup</th><th>Daftar Action</th></tr></thead><tbody id="recentDaily"></tbody></table></div></section>
+      <section class="panel table-section"><div class="panel-head"><div><span class="eyebrow">RECENT REPORT</span><h2>Breakdown Report</h2></div></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Tanggal</th><th>Unit</th><th>HM</th><th>Location</th><th>Trouble</th><th>Analisa</th><th>Action</th><th>Preventif</th><th>Part Name</th><th>Mekanik</th><th>Nama Grup</th></tr></thead><tbody id="recentBreakdown"></tbody></table></div></section>
+      <section class="panel table-section"><div class="panel-head"><div><span class="eyebrow">RECENT REPORT</span><h2>Lifetime Part</h2></div></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Tanggal</th><th>Unit</th><th>HM</th><th>Pengirim</th><th>Nama Komponen</th><th>Status Komponen</th><th>Riwayat ke-</th></tr></thead><tbody id="recentLife"></tbody></table></div></section>
+    </div>
 
-    .loader {
-      width: 42px;
-      height: 42px;
-      border: 4px solid #294057;
-      border-top-color: #60b8ff;
-      border-radius: 50%;
-      animation: spin 0.8s linear infinite;
-      margin: 25px auto;
-    }
+    <div class="view" id="view-analysis"><section class="panel trend-panel" aria-label="Maintenance Activity Trend"><div class="panel-head"><div><h2>Maintenance Activity Trend</h2><p>Periode mengikuti filter dashboard</p></div></div><div class="trend-legend"><span><i class="trend-dot daily"></i>Daily Activity</span><span><i class="trend-dot bus"></i>Breakdown BUS</span></div><div class="trend-graphic" id="maintenanceTrendAnalysis"></div></section><div class="two-cols"><section class="panel"><div class="panel-head"><h2>Mayor Komponen Sering Rusak</h2></div><div class="bar-list" id="majorAnalysis"></div></section><section class="panel"><div class="panel-head"><h2>Ranking Penggantian Part</h2><button class="btn small" id="showAllAnalysis">Lihat semua</button></div><div class="bar-list" id="replacementAnalysis"></div></section></div><section class="panel"><div class="panel-head"><h2>Breakdown per Unit</h2></div><div class="bar-list" id="unitBreakdownChart"></div></section></div>
+    <div class="view" id="view-unit"><section class="panel"><div class="panel-head"><h2>Aktivitas dan breakdown per unit</h2><p>Ikuti filter unit dan periode di bagian atas.</p></div><div class="bar-list" id="unitActivityChart"></div></section></div>
+    <div class="view" id="view-reports"><section class="panel"><div class="panel-head"><div><span class="eyebrow">REPORTS</span><h2>Daftar Laporan</h2><p>Excel berisi semua hasil filter yang sedang aktif.</p></div><div class="report-options"><select class="inline-select" id="reportType"><option value="activity">Daily Activity</option><option value="breakdown">Breakdown Report</option><option value="lifetime">Lifetime Part</option></select><button type="button" class="btn" id="reportCopy">Salin</button><button type="button" class="btn" id="reportExcel">↓ Download Excel (.xlsx)</button></div></div><div class="table-scroll"><table class="data-table"><thead id="reportHead"></thead><tbody id="reportBody"></tbody></table></div><p class="table-footer" id="reportCount"></p><p class="copy-note" id="reportFeedback" aria-live="polite"></p></section></div>
 
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
+    <div class="view" id="view-wa"><section class="panel"><div class="panel-head"><div><span class="eyebrow">WHATSAPP SYSTEM LOG</span><h2>WA Log</h2><p>Hanya grup aktif pada WA_GROUPS. WA Log ditampilkan untuk pemantauan, tanpa tombol salin atau ekspor Excel.</p></div></div><div class="subnav"><select class="inline-select" id="waStatus"><option value="">Semua status</option><option>saved</option><option>periksa</option><option>ignored</option><option>duplicate</option><option>error</option><option>reply_sent</option><option>reply_queued</option></select><select class="inline-select" id="waGroup"><option value="">Semua grup aktif</option></select><input class="inline-select" type="search" id="waSearch" placeholder="Cari WA Log…" /></div><div class="sticky-actions"><span class="muted" id="waCount">0 baris</span></div><div class="table-scroll"><table class="data-table"><thead><tr><th>Waktu</th><th>Status</th><th>Nama Grup</th><th>Pengirim</th><th>Hasil</th><th>Alasan</th><th>Isi Ringkas</th><th>Slot Penerima</th></tr></thead><tbody id="waBody"></tbody></table></div><p class="table-footer" id="waFoot"></p></section></div>
+    <div class="footer-status" id="footerStatus">Mode tampilan baca-saja. Data tidak diubah.</div>
+  </main>
+</div>
+<div class="copy-panel" id="copyPanel" hidden><div class="copy-card" role="dialog" aria-modal="true" aria-label="Salin laporan"><h2>Salin laporan secara manual</h2><p class="muted">Jika clipboard otomatis dibatasi browser, pilih semua teks berikut lalu gunakan Salin / Copy.</p><textarea id="copyText" readonly></textarea><div class="actions"><button type="button" class="btn" id="copyClose">Tutup</button></div></div></div><script>/* DRILL TCMM Dashboard V5.2, vanilla JavaScript, without third-party libraries */
+(() => {
+'use strict';
+const byId=id=>document.getElementById(id);
+const NAV={overview:['Operations Overview','Monitoring kegiatan, komponen, dan breakdown unit.'],analysis:['Analysis','Mayor komponen yang sering rusak dan ranking penggantian.'],unit:['Unit','Perbandingan aktivitas setiap unit drilling.'],reports:['Reports','Laporan lengkap yang dapat difilter dan diekspor.'],wa:['WA Log','Status saved, periksa, duplicate, dan laporan yang diabaikan.']};
+const REPORT_HEADERS={
+  activity:['Tanggal','Kode DR','HM','Nama Pengirim','Nama Grup','Daftar Action'],
+  breakdown:['Status','Code Number','Date','HM','Location','Start Time Repair','Finish Time Repair','Trouble','Analisa','Action','Preventif','Mayor Komponen','Part Name','Part Number','Mekanik','Pengirim WhatsApp','Nama Grup','Waktu Diterima'],
+  lifetime:['Tanggal','Kode DR','HM','Pengirim','Nama Komponen','Status Komponen','Riwayat Ke-']
+};
+const $={data:{activity:[],lifetime:[],breakdown:[],waLog:[],allowedGroups:[]},filtered:{activity:[],lifetime:[],breakdown:[],waLog:[]},active:'overview',preset:'all',showAllReplace:false,waFiltered:[],busy:false};
+const s=v=>String(v??'').trim();
+const nfmt=n=>Number(n||0).toLocaleString('id-ID');
+const txt=(id,value)=>{const x=byId(id);if(x)x.textContent=String(value??'');};
+const norm=v=>s(v).normalize('NFKC').replace(/\s+/g,' ').toLocaleUpperCase('id-ID');
+function dateKey(v){
+ const t=s(v); if(!t)return '';
+ let m=t.match(/^(\d{1,2})[\/\.\-](\d{1,2})[\/\.\-](\d{4})/);
+ if(m){const day=+m[1],mon=+m[2],year=+m[3];const d=new Date(year,mon-1,day);if(d.getFullYear()!==year||d.getMonth()!==mon-1||d.getDate()!==day)return '';return `${year}-${String(mon).padStart(2,'0')}-${String(day).padStart(2,'0')}`;}
+ m=t.match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);if(m)return `${m[1]}-${m[2].padStart(2,'0')}-${m[3].padStart(2,'0')}`;
+ return '';
+}
+function formatDate(v){const k=dateKey(v);if(!k)return s(v);const [y,m,d]=k.split('-');return `${d}/${m}/${y}`;}
+function formatTime(v){const k=dateKey(v);if(!k)return s(v);const time=(s(v).match(/\b\d{1,2}:\d{2}(?::\d{2})?\b/)||[])[0]||'';return formatDate(v)+(time?' '+time:'');}
+function getDate(r,type){return dateKey(type==='activity'?r.date:type==='lifetime'?r.date:type==='breakdown'?r.date:r.time);}
+function todayIso(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;}
+function isInDate(r,type,from,to){if(!from&&!to)return true;const d=getDate(r,type);return !!d && (!from||d>=from)&&(!to||d<=to);}
+function filteredByGlobal(r,type){
+ const unit=byId('unitFilter').value,search=norm(byId('searchFilter').value);
+ const from=byId('dateFrom').value,to=byId('dateTo').value;
+ if(unit && type!=='waLog' && norm(r.unit)!==unit)return false;
+ if(!isInDate(r,type,from,to))return false;
+ if(search && !norm(Object.values(r).join(' ')).includes(search))return false;
+ return true;
+}
+function optionsForUnits(){
+ const select=byId('unitFilter'),prev=select.value,all=[...$.data.activity,...$.data.lifetime,...$.data.breakdown];
+ const names=[...new Set(all.map(r=>norm(r.unit)).filter(Boolean))].sort();select.replaceChildren();
+ appendOption(select,'','Semua unit');names.forEach(x=>appendOption(select,x,x));if(names.includes(prev))select.value=prev;
+}
+function appendOption(sel,value,label){const o=document.createElement('option');o.value=value;o.textContent=label;sel.appendChild(o);}
+function setPreset(n){
+ $.preset=n;const now=new Date();
+ if(n==='all'){byId('dateFrom').value='';byId('dateTo').value='';}
+ else {const days=+n;const from=new Date(now.getFullYear(),now.getMonth(),now.getDate()-days+1);const yyyy=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;byId('dateFrom').value=yyyy(from);byId('dateTo').value=yyyy(now);}
+ document.querySelectorAll('[data-period]').forEach(b=>b.classList.toggle('active',b.dataset.period===n));applyFilters();
+}
+function blankRow(body,cols,msg='Belum ada data sesuai filter'){
+ body.replaceChildren();const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=cols;td.className='empty';td.textContent=msg;tr.appendChild(td);body.appendChild(tr);
+}
+function addRows(bodyId,data,mapper,limit=6){
+ const body=byId(bodyId);body.replaceChildren();if(!data.length){blankRow(body,mapper([]).length);return;}
+ const slice=data.slice(0,limit),frag=document.createDocumentFragment();
+ slice.forEach(r=>{const tr=document.createElement('tr');mapper(r).forEach(col=>{
+   const td=document.createElement('td');td.textContent=s(col.value);td.className=col.className||'';
+   if(col.badge){const sp=document.createElement('span');sp.className='badge '+norm(col.value).toLowerCase();sp.textContent=s(col.value);td.replaceChildren(sp);}
+   tr.appendChild(td);
+ });frag.appendChild(tr);});body.appendChild(frag);
+}
+const dailyRow=r=>[{value:formatDate(r.date),className:'nowrap'},{value:r.unit,className:'nowrap'},{value:r.hm,className:'nowrap'},
+ {value:r.sender,className:'wrap left'},{value:r.group,className:'wrap left'},{value:r.actions,className:'wrap left'}];
+const lifeRow=r=>[{value:formatDate(r.date),className:'nowrap'},{value:r.unit,className:'nowrap'},{value:r.hm,className:'nowrap'},
+ {value:r.sender,className:'wrap left'},{value:r.component,className:'wrap left'},{value:r.status,className:'wrap left'},{value:r.history,className:'nowrap'}];
+const breakdownRow=r=>[
+ {value:formatDate(r.date),className:'nowrap'},{value:r.unit,className:'nowrap'},{value:r.hm,className:'nowrap'},
+ ...['location','trouble','analisa','action','preventif','partName','mechanic','group'].map(k=>({value:r[k],className:'wrap left'}))];
+const waRow=r=>[{value:formatTime(r.time),className:'nowrap'},{value:r.status,badge:true},{value:r.group,className:'wrap left'},{value:r.sender,className:'wrap left'},
+ {value:r.result,className:'wrap left'},{value:r.reason,className:'wrap left'},{value:r.summary,className:'wrap left'},{value:r.slot,className:'nowrap'}];
+function sortDate(arr,type){return [...arr].sort((a,b)=>getDate(b,type).localeCompare(getDate(a,type)));}
+function count(items,fn){const map=new Map();items.forEach(r=>{const k=norm(fn(r));if(!k||k==='TIDAK DISEBUTKAN'||k==='-')return;map.set(k,(map.get(k)||0)+1);});return [...map.entries()].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0]));}
+function replacementCounts(){return count($.filtered.lifetime,r=>r.component);}
+function majorCounts(){return count($.filtered.breakdown.filter(r=>norm(r.status)==='BUS'),r=>r.major);}
+function paintBars(id,items,limit){const root=byId(id);root.replaceChildren();const data=limit?items.slice(0,limit):items;
+ if(!data.length){const p=document.createElement('p');p.className='empty';p.textContent='Belum ada data untuk periode/filter ini';root.append(p);return;}
+ const max=Math.max(1,data[0][1]);data.forEach(([name,value],i)=>{const row=document.createElement('div');row.className='bar-item';const label=document.createElement('span');label.className='bar-name';label.textContent=`${i+1}. ${name}`;const track=document.createElement('div');track.className='bar-track';const bar=document.createElement('div');bar.className='bar-fill';bar.style.width=`${Math.max(3,100*value/max)}%`;track.append(bar);const count=document.createElement('span');count.className='bar-value';count.textContent=nfmt(value);row.append(label,track,count);root.append(row);});
+}
 
-    a {
-      color: #60b8ff;
-    }
-  </style>
-</head>
+/* MAINTENANCE ACTIVITY TREND V5.2 — murni SVG, tanpa CDN */
+function trendLocalDate(key) {
+ const [y,m,d]=String(key).split('-').map(Number);
+ return new Date(y,m-1,d,12);
+}
+function trendDateKey(date) {
+ const y=date.getFullYear(),m=String(date.getMonth()+1).padStart(2,'0'),d=String(date.getDate()).padStart(2,'0');
+ return `${y}-${m}-${d}`;
+}
+function trendBucket(key,mode) {
+ if(mode==='month')return key.slice(0,7);
+ if(mode==='week'){
+  const d=trendLocalDate(key);
+  d.setDate(d.getDate()-(d.getDay()+6)%7); // pekan dimulai Senin
+  return trendDateKey(d);
+ }
+ return key;
+}
+function maintenanceSeries() {
+ const daily=$.filtered.activity.map(r=>dateKey(r.date)).filter(Boolean);
+ const bus=$.filtered.breakdown.filter(r=>norm(r.status)==='BUS').map(r=>dateKey(r.date)).filter(Boolean);
+ const all=daily.concat(bus).sort();
+ if(!all.length)return null;
+ const filterStart=byId('dateFrom').value,filterEnd=byId('dateTo').value;
+ const start=filterStart||all[0],end=filterEnd||all[all.length-1];
+ if(start>end)return null;
+ const days=Math.max(1,Math.round((trendLocalDate(end)-trendLocalDate(start))/86400000)+1);
+ const mode=days<=45?'day':days<=180?'week':'month';
+ const a=new Map(),b=new Map();
+ daily.forEach(k=>{const z=trendBucket(k,mode);a.set(z,(a.get(z)||0)+1);});
+ bus.forEach(k=>{const z=trendBucket(k,mode);b.set(z,(b.get(z)||0)+1);});
+ const keys=[],cursor=trendLocalDate(start),finish=trendLocalDate(end);
+ for(let i=0;cursor<=finish&&i<10000;i++){
+  const z=trendBucket(trendDateKey(cursor),mode);
+  if(keys[keys.length-1]!==z)keys.push(z);
+  if(mode==='month'){cursor.setDate(1);cursor.setMonth(cursor.getMonth()+1);}
+  else cursor.setDate(cursor.getDate()+(mode==='week'?7:1));
+ }
+ // Pastikan bucket akhir muncul ketika rentang berhenti di tengah minggu/bulan.
+ const last=trendBucket(end,mode);
+ if(!keys.includes(last))keys.push(last);
+ return {mode,keys,activity:keys.map(k=>a.get(k)||0),breakdown:keys.map(k=>b.get(k)||0),dailyTotal:daily.length,busTotal:bus.length};
+}
+function trendLabel(key,mode) {
+ if(mode==='month')return key.slice(5,7)+'/'+key.slice(0,4);
+ return key.slice(8,10)+'/'+key.slice(5,7);
+}
+function drawMaintenanceTrend(id,series) {
+ const root=byId(id);if(!root)return;root.replaceChildren();
+ if(!series||!series.keys.length){const p=document.createElement('p');p.className='empty';p.textContent='Tidak ada laporan maintenance pada filter ini';root.appendChild(p);return;}
+ const NS='http://www.w3.org/2000/svg',W=880,H=285,left=50,right=18,top=22,bottom=45;
+ const width=W-left-right,height=H-top-bottom,peak=Math.max(1,...series.activity,...series.breakdown),stepValue=Math.max(1,Math.ceil(peak/4)),axisMax=stepValue*4;
+ const svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.setAttribute('role','img');
+ svg.setAttribute('aria-label',`Maintenance Activity Trend, ${series.dailyTotal} Daily Activity dan ${series.busTotal} Breakdown BUS`);
+ const element=(tag,attrs,text)=>{const el=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>el.setAttribute(k,v));if(text!==undefined)el.textContent=text;svg.appendChild(el);return el;};
+ const x=i=>left+(series.keys.length===1?width/2:(i/(series.keys.length-1))*width);
+ const y=v=>top+height-(v/axisMax)*height;
+ for(let step=0;step<=4;step++){
+  const value=stepValue*step,yy=y(value);
+  element('line',{x1:left,y1:yy,x2:W-right,y2:yy,stroke:'#34516a','stroke-width':1,'stroke-dasharray':step===0?'':'3 5'});
+  element('text',{x:left-8,y:yy+4,'text-anchor':'end'},String(value));
+ }
+ const n=series.keys.length,skip=Math.max(1,Math.ceil(n/7));
+ series.keys.forEach((k,i)=>{if(i%skip===0||i===n-1)element('text',{x:x(i),y:H-15,'text-anchor':'middle'},trendLabel(k,series.mode));});
+ const plot=(values,color,name)=>{
+  const points=values.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(' ');
+  element('polyline',{points,fill:'none',stroke:color,'stroke-width':2.8,'stroke-linecap':'round','stroke-linejoin':'round'});
+  values.forEach((v,i)=>{
+   if(n>60&&i%Math.ceil(n/60)!==0&&i!==n-1)return;
+   const circle=element('circle',{cx:x(i),cy:y(v),r:3.7,fill:color,stroke:'#102840','stroke-width':1.4});
+   const title=document.createElementNS(NS,'title');title.textContent=`${name}: ${v} laporan — ${trendLabel(series.keys[i],series.mode)}`;circle.appendChild(title);
+  });
+ };
+ plot(series.activity,'#45c7ef','Daily Activity');plot(series.breakdown,'#ffba74','Breakdown BUS');
+ root.appendChild(svg);
+}
+function renderMaintenanceTrend(){
+ const series=maintenanceSeries();
+ drawMaintenanceTrend('maintenanceTrendChart',series);
+ drawMaintenanceTrend('maintenanceTrendAnalysis',series);
+ if(series)txt('maintenanceTrendNote',`Total ${nfmt(series.dailyTotal)} Daily Activity dan ${nfmt(series.busTotal)} Breakdown BUS · ditampilkan per ${series.mode==='day'?'hari':series.mode==='week'?'minggu':'bulan'}.`);
+ else txt('maintenanceTrendNote','Belum ada laporan pada rentang tanggal dan unit ini.');
+}
 
-<body>
+function renderOverview(){
+ txt('metricDaily',nfmt($.filtered.activity.length));
+ txt('metricBreakdown',nfmt($.filtered.breakdown.filter(x=>norm(x.status)==='BUS').length));
+ txt('metricLife',nfmt($.filtered.lifetime.length));
+ const majors=majorCounts(),parts=replacementCounts();
+ paintBars('majorChart',majors,5);paintBars('replacementChart',parts,$.showAllReplace?undefined:10);
+ paintBars('majorAnalysis',majors,5);paintBars('replacementAnalysis',parts,$.showAllReplace?undefined:10);
+ txt('showAllReplacements',$.showAllReplace?'Tampilkan 10 besar':'Lihat semua');
+ txt('showAllAnalysis',$.showAllReplace?'Tampilkan 10 besar':'Lihat semua');
+ addRows('recentDaily',sortDate($.filtered.activity,'activity'),dailyRow,7);
+ addRows('recentBreakdown',sortDate($.filtered.breakdown,'breakdown'),breakdownRow,7);
+ addRows('recentLife',sortDate($.filtered.lifetime,'lifetime'),lifeRow,7);
+ paintBars('unitBreakdownChart',count($.filtered.breakdown.filter(r=>norm(r.status)==='BUS'),r=>r.unit),30);
+ paintBars('unitActivityChart',count($.filtered.activity,r=>r.unit),30);
+ renderMaintenanceTrend();
+}
+function reportRow(r,type){
+ if(type==='activity')return dailyRow(r);
+ if(type==='lifetime')return lifeRow(r);
+ return [
+ {value:r.status,badge:true},{value:r.unit},{value:formatDate(r.date)},{value:r.hm},
+ ...['location','start','finish','trouble','analisa','action','preventif','major','partName','partNumber','mechanic','sender','group','received'].map(k=>({value:r[k],className:'wrap left'}))
+ ];
+}
+function showReport(){const type=byId('reportType').value,head=byId('reportHead');head.replaceChildren();const tr=document.createElement('tr');
+ REPORT_HEADERS[type].forEach(h=>{const th=document.createElement('th');th.textContent=h;tr.append(th)});head.append(tr);
+ const arr=sortDate($.filtered[type],type),limit=250;
+ addRows('reportBody',arr,r=>reportRow(r,type),limit);
+ txt('reportCount',`Menampilkan ${nfmt(Math.min(arr.length,limit))} dari ${nfmt(arr.length)} baris. File Excel mencakup semua hasil filter.`);
+}
+function activeWaGroups(){const select=byId('waGroup'),prev=select.value;select.replaceChildren();appendOption(select,'','Semua grup aktif');($.data.allowedGroups||[]).forEach(x=>appendOption(select,x,x));if([...select.options].some(x=>x.value===prev))select.value=prev;}
+function updateWa(){const status=norm(byId('waStatus').value),group=norm(byId('waGroup').value),search=norm(byId('waSearch').value);
+ $.waFiltered=sortDate($.filtered.waLog.filter(r=>(!status||norm(r.status)===status)&&(!group||norm(r.group)===group)&&(!search||norm(Object.values(r).join(' ')).includes(search))),'waLog');
+ const limit=350;addRows('waBody',$.waFiltered,waRow,limit);
+ txt('waCount',`${nfmt($.waFiltered.length)} dari ${nfmt($.filtered.waLog.length)} baris`);
+ txt('waFoot',`Menampilkan ${nfmt(Math.min(limit,$.waFiltered.length))} dari ${nfmt($.waFiltered.length)} baris sesuai filter. Ekspor WA Log dinonaktifkan.`);
+}
+function applyFilters(){for(const type of ['activity','lifetime','breakdown','waLog'])$.filtered[type]=($.data[type]||[]).filter(r=>filteredByGlobal(r,type));renderOverview();showReport();updateWa();}
+function setView(view){$.active=view;document.querySelectorAll('.view').forEach(p=>p.classList.toggle('active',p.id==='view-'+view));document.querySelectorAll('.nav-btn').forEach(p=>p.classList.toggle('active',p.dataset.view===view));
+ txt('pageTitle',NAV[view][0]);txt('pageDesc',NAV[view][1]);byId('sidebar').classList.remove('open');byId('overlay').classList.remove('show');}
+function switchRank(){ $.showAllReplace=!$.showAllReplace;renderOverview(); }
+function reportArray(type){return sortDate($.filtered[type],type).map(r=>reportRow(r,type).map(c=>s(c.value)));}
+async function copyReport(){
+ const type=byId('reportType').value;
+ if(!REPORT_HEADERS[type]) return;
+ const data=[REPORT_HEADERS[type],...reportArray(type)];
+ const tsv=data.map(row=>row.map(cell=>String(cell).replace(/\t/g,' ').replace(/\r?\n/g,' | ')).join('\t')).join('\n');
+ let success=false;
+ try { if(navigator.clipboard && window.isSecureContext){await navigator.clipboard.writeText(tsv);success=true;} }catch(e){}
+ if(!success){const field=document.createElement('textarea');field.value=tsv;field.style.cssText='position:fixed;top:0;left:0;width:2px;height:2px;opacity:0';document.body.append(field);field.focus();field.select();try{success=document.execCommand('copy')}catch(e){}field.remove();}
+ if(success){txt('reportFeedback',`${nfmt($.filtered[type].length)} baris ${byId('reportType').selectedOptions[0].textContent} disalin.`);}
+ else {txt('reportFeedback','Clipboard dibatasi browser. Gunakan kotak salin manual.');byId('copyText').value=tsv;byId('copyPanel').hidden=false;byId('copyText').focus();byId('copyText').select();}
+}
+/* Minimal valid XLSX generator using ZIP STORE (no external CDN/library). */
+const eXml=v=>String(v??'').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g,' ').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&apos;');
+function excelCol(i){let n=i+1,out='';while(n>0){n--;out=String.fromCharCode(65+n%26)+out;n=Math.floor(n/26);}return out;}
+function sheetXml(rows){let xml='<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="1" topLeftCell="A2" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews><sheetData>';
+ rows.forEach((r,i)=>{xml+=`<row r="${i+1}">`;r.forEach((c,j)=>{let str=eXml(c);xml+=`<c r="${excelCol(j)}${i+1}" t="inlineStr"${i===0?' s="1"':''}><is><t xml:space="preserve">${str}</t></is></c>`;});xml+='</row>';});return xml+'</sheetData></worksheet>';}
+function crc32(bytes){let c=0xFFFFFFFF;for(const b of bytes){c^=b;for(let i=0;i<8;i++)c=c&1?0xEDB88320^(c>>>1):c>>>1;}return(c^0xFFFFFFFF)>>>0;}
+function le16(n){return [n&255,(n>>>8)&255]};function le32(n){return [n&255,(n>>>8)&255,(n>>>16)&255,(n>>>24)&255]};
+function zipStore(files){const enc=new TextEncoder(),chunks=[],central=[];let offset=0;
+ const put=bytes=>{const a=bytes instanceof Uint8Array?bytes:Uint8Array.from(bytes);chunks.push(a);offset+=a.length;};
+ for(const [name,body] of files){const n=enc.encode(name),d=enc.encode(body),start=offset,crc=crc32(d);
+ put([...le32(0x04034b50),...le16(20),...le16(0x0800),...le16(0),...le16(0),...le16(0),...le32(crc),...le32(d.length),...le32(d.length),...le16(n.length),...le16(0)]);put(n);put(d);
+ central.push([...le32(0x02014b50),...le16(20),...le16(20),...le16(0x0800),...le16(0),...le16(0),...le16(0),...le32(crc),...le32(d.length),...le32(d.length),...le16(n.length),...le16(0),...le16(0),...le16(0),...le16(0),...le32(0),...le32(start)],n);
+ }
+ const centralAt=offset;central.forEach(b=>put(b));const centralLen=offset-centralAt;
+ put([...le32(0x06054b50),...le16(0),...le16(0),...le16(files.length),...le16(files.length),...le32(centralLen),...le32(centralAt),...le16(0)]);
+ return new Blob(chunks,{type:'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'});
+}
+function workbookXlsx(rows,sheetName){
+ const files=[
+ ['[Content_Types].xml','<?xml version="1.0" encoding="UTF-8"?><Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/worksheets/sheet1.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/></Types>'],
+ ['_rels/.rels','<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>'],
+ ['xl/workbook.xml',`<?xml version="1.0" encoding="UTF-8"?><workbook xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"><sheets><sheet name="${eXml(sheetName)}" sheetId="1" r:id="rId1"/></sheets></workbook>`],
+ ['xl/_rels/workbook.xml.rels','<?xml version="1.0" encoding="UTF-8"?><Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships"><Relationship Id="rId1" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/worksheet" Target="worksheets/sheet1.xml"/><Relationship Id="rId2" Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>'],
+ ['xl/styles.xml','<?xml version="1.0" encoding="UTF-8"?><styleSheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF1F3A56"/><bgColor indexed="64"/></patternFill></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="1" borderId="0" xfId="0" applyFont="1" applyFill="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>'],
+ ['xl/worksheets/sheet1.xml',sheetXml(rows)]
+ ];return zipStore(files);
+}
+function downloadXlsx(rows,name,sheet){try{const blob=workbookXlsx(rows,sheet),url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.style.display='none';document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),120000);return true;}catch(e){console.error('Excel export error:',e);return false;}}
+function exportReport(){const type=byId('reportType').value,ok=downloadXlsx([REPORT_HEADERS[type],...reportArray(type)],`DRILL_TCMM_${type}_${todayIso()}.xlsx`,REPORT_HEADERS[type][0].slice(0,31));txt('reportCount',ok?`Excel sedang disiapkan untuk ${nfmt($.filtered[type].length)} baris. Periksa Downloads browser.`:'Ekspor Excel gagal.');}
+const API="https://script.google.com/macros/s/AKfycbz5EanbNkqsqGSxoo8nOXUE0kLt2rfwBtHtwx5Hcohu0yQZVhEU4c_13Jnh8X6IKDRD/exec";
+async function loadData(){
+ if($.busy)return;
+ $.busy=true;byId("refreshBtn").disabled=true;txt("loadStatus","Memuat laporan…");
+ try{
+ if(!API.startsWith("https://script.google.com/macros/s/"))throw Error("Isi URL /exec di index.html.");
+ const r=await fetch(API,{method:"GET",credentials:"omit",cache:"no-store",signal:AbortSignal.timeout(60000)});
+ const data=await r.json();
+ if(data.error)throw Error(data.error);
+  $.busy=false;byId('refreshBtn').disabled=false;
+  if(!data||!Array.isArray(data.activity))return txt('loadStatus','Format data tidak cocok');
+  $.data=data;optionsForUnits();activeWaGroups();applyFilters();
+  txt('loadStatus','● Terhubung');txt('syncTime','Update: '+(data.meta?.updated||''));
+  if(data.meta?.truncated&&Object.values(data.meta.truncated).some(Boolean))txt('footerStatus','Peringatan: sebagian tab melebihi MAX_ROWS_PER_TAB; ringkasan merupakan sebagian data.');
+ }catch(err){txt("loadStatus","Gagal memuat");txt("footerStatus",err.message);alert("Data belum dimuat. "+err.message)}
+ finally{$.busy=false;byId("refreshBtn").disabled=false}
 
-  <div>
-    <h2>DRILLING TCMM</h2>
-
-    <div class="loader"></div>
-
-    <p>Membuka Maintenance Dashboard...</p>
-
-    <a id="open">Buka Dashboard</a>
-  </div>
-
-  <script>
-    const DASHBOARD_URL =
-      "https://script.google.com/macros/s/AKfycbz5EanbNkqsqGSxoo8nOXUE0kLt2rfwBtHtwx5Hcohu0yQZVhEU4c_13Jnh8X6IKDRD/exec";
-
-    document.getElementById("open").href =
-      DASHBOARD_URL;
-
-    window.location.replace(DASHBOARD_URL);
-  </script>
-
-</body>
-</html>
+}
+function bind(){
+ document.querySelectorAll('.nav-btn').forEach(b=>b.addEventListener('click',()=>setView(b.dataset.view)));
+ document.querySelectorAll('[data-period]').forEach(b=>b.addEventListener('click',()=>setPreset(b.dataset.period)));
+ ['unitFilter','searchFilter'].forEach(id=>byId(id).addEventListener(id==='searchFilter'?'input':'change',applyFilters));
+ ['dateFrom','dateTo'].forEach(id=>byId(id).addEventListener('change',()=>{$.preset='custom';document.querySelectorAll('[data-period]').forEach(b=>b.classList.remove('active'));applyFilters();}));
+ byId('resetFilters').addEventListener('click',()=>{byId('unitFilter').value='';byId('searchFilter').value='';byId('waStatus').value='';byId('waGroup').value='';byId('waSearch').value='';setPreset('all');});
+ ['showAllReplacements','showAllAnalysis'].forEach(id=>byId(id).addEventListener('click',switchRank));
+ byId('reportType').addEventListener('change',showReport);
+ ['waStatus','waGroup'].forEach(id=>byId(id).addEventListener('change',updateWa));byId('waSearch').addEventListener('input',updateWa);
+ byId('copyClose').addEventListener('click',()=>{byId('copyPanel').hidden=true;});
+ byId('reportCopy').addEventListener('click',copyReport);
+ byId('reportExcel').addEventListener('click',exportReport);
+ const waView=byId('view-wa');
+ ['copy','cut','dragstart','contextmenu'].forEach(eventName=>waView.addEventListener(eventName,event=>event.preventDefault()));
+ byId('refreshBtn').addEventListener('click',loadData);
+ byId('menuToggle').addEventListener('click',()=>{byId('sidebar').classList.add('open');byId('overlay').classList.add('show');});
+ byId('overlay').addEventListener('click',()=>{byId('sidebar').classList.remove('open');byId('overlay').classList.remove('show');});
+}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>{bind();loadData();},{once:true});else{bind();loadData();}
+})();
+</script></body></html>
